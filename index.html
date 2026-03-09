@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamad Qoi Alfikri | Web Developer</title>
+  <meta name="description" content="Portfolio dan CV Muhamad Qoi Alfikri, Web Developer fokus pada aplikasi modern, performa, dan clean architecture." />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://alfikri2345.github.io/cv-web/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhamad Qoi Alfikri | Web Developer" />
+  <meta name="twitter:description" content="Portfolio profesional dengan pengalaman, skill, project, dan kontak." />
+  <meta name="twitter:image" content="https://alfikri2345.github.io/cv-web/og-image.svg" />
+  <meta property="og:title" content="Muhamad Qoi Alfikri | Web Developer" />
+  <meta property="og:description" content="Portfolio profesional dengan pengalaman, skill, dan project utama." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:url" content="https://alfikri2345.github.io/cv-web/" />
+  <meta property="og:image" content="https://alfikri2345.github.io/cv-web/og-image.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Preview portfolio Muhamad Qoi Alfikri" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="qoi.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">Qoi Alfikri</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="nav">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Skill</a>
+        <a href="#projects">Project</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container reveal">
+      <p class="eyebrow">Web Developer • IT Consultant</p>
+      <h1>Membangun produk web yang cepat, rapi, dan siap scale.</h1>
+      <p class="hero-copy">
+        Saya Muhamad Qoi Alfikri, sarjana Teknik Informatika yang fokus pada frontend-modern,
+        backend maintainable, dan arsitektur sistem yang jelas.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Hubungi Saya</a>
+        <a class="btn btn-ghost" href="CV-Muhamad-Qoi-Alfikri.pdf" download>Download CV</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya menggabungkan rekayasa software dan pendekatan desain produk untuk membuat aplikasi yang enak dipakai,
+        mudah dikembangkan tim, dan efisien di produksi.
+      </p>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <h2>Keahlian Teknis</h2>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Frontend Engineering</h3>
+          <p>HTML, CSS, JavaScript, responsive UI, performa rendering.</p>
+          <div class="meter"><span style="--level: 90%"></span></div>
+        </article>
+        <article class="skill-card">
+          <h3>Backend Development</h3>
+          <p>API design, auth flow, database integration, deployment dasar.</p>
+          <div class="meter"><span style="--level: 85%"></span></div>
+        </article>
+        <article class="skill-card">
+          <h3>System Thinking</h3>
+          <p>Struktur modular, clean code, maintainability, troubleshooting.</p>
+          <div class="meter"><span style="--level: 80%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <h2>Project Pilihan</h2>
+      <div class="project-list">
+        <article class="project-card">
+          <h3>Sistem Informasi Akademik</h3>
+          <p>Aplikasi multi-role untuk admin, dosen, dan mahasiswa dengan alur data terstruktur.</p>
+          <p class="tags">Role based access • Dashboard • CRUD terintegrasi</p>
+        </article>
+        <article class="project-card">
+          <h3>Landing Page Bisnis Lokal</h3>
+          <p>Website cepat untuk kebutuhan branding dan lead generation UMKM.</p>
+          <p class="tags">Responsive • SEO dasar • Form WhatsApp</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container reveal">
+      <h2>Galeri</h2>
+      <p>Tambahkan gambar portfolio dari device untuk ditampilkan sebagai preview.</p>
+      <label class="upload-box" for="galleryInput">
+        <span>Pilih gambar</span>
+        <small>Format: JPG, PNG, WEBP</small>
+      </label>
+      <input id="galleryInput" class="gallery-input" type="file" accept="image/*" multiple />
+      <div id="galleryGrid" class="gallery-grid">
+        <p class="gallery-empty">Belum ada gambar dipilih.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section container reveal">
+      <h2>Pengalaman</h2>
+      <ol class="timeline">
+        <li>
+          <p class="time">2023 - Sekarang</p>
+          <h3>Freelance Web Developer</h3>
+          <p>Mengembangkan website dan web app untuk kebutuhan personal brand dan bisnis.</p>
+        </li>
+        <li>
+          <p class="time">2022</p>
+          <h3>Academic System Project</h3>
+          <p>Implementasi sistem informasi berbasis web dengan skenario multi-pengguna.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h2>Kontak</h2>
+      <p>Terbuka untuk kolaborasi project, freelance, atau full-time role.</p>
+      <div class="contact-grid">
+        <a href="mailto:alfikriqoi@gmail.com">alfikriqoi@gmail.com</a>
+        <a href="https://wa.me/6282315992398" target="_blank" rel="noreferrer">WhatsApp: 082315992398</a>
+        <a href="https://instagram.com/mr.zetsu_" target="_blank" rel="noreferrer">Instagram: @mr.zetsu_</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Muhamad Qoi Alfikri</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mainNav = document.getElementById('mainNav');
+    const navLinks = mainNav.querySelectorAll('a');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        if (mainNav.classList.contains('open')) {
+          mainNav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    reveals.forEach((el) => observer.observe(el));
+
+    const meters = document.querySelectorAll('.meter span');
+    const meterObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.width = getComputedStyle(entry.target).getPropertyValue('--level');
+          meterObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.6 });
+
+    meters.forEach((bar) => meterObserver.observe(bar));
+
+    const galleryInput = document.getElementById('galleryInput');
+    const galleryGrid = document.getElementById('galleryGrid');
+    let previewUrls = [];
+
+    galleryInput.addEventListener('change', (event) => {
+      previewUrls.forEach((url) => URL.revokeObjectURL(url));
+      previewUrls = [];
+      const files = Array.from(event.target.files || []);
+      galleryGrid.innerHTML = '';
+
+      if (!files.length) {
+        galleryGrid.innerHTML = '<p class="gallery-empty">Belum ada gambar dipilih.</p>';
+        return;
+      }
+
+      files.forEach((file) => {
+        if (!file.type.startsWith('image/')) {
+          return;
+        }
+
+        const card = document.createElement('figure');
+        card.className = 'gallery-card';
+
+        const img = document.createElement('img');
+        const objectUrl = URL.createObjectURL(file);
+        previewUrls.push(objectUrl);
+        img.src = objectUrl;
+        img.alt = file.name;
+        img.loading = 'lazy';
+
+        const caption = document.createElement('figcaption');
+        caption.textContent = file.name;
+
+        card.appendChild(img);
+        card.appendChild(caption);
+        galleryGrid.appendChild(card);
+      });
+
+      if (!galleryGrid.children.length) {
+        galleryGrid.innerHTML = '<p class="gallery-empty">File yang dipilih bukan gambar.</p>';
+      }
+
+      galleryInput.value = '';
+    });
+  </script>
+</body>
+</html>
+
